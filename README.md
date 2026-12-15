@@ -42,8 +42,8 @@ Install the binary, `FunctionFS` blobs, and systemd units:
 ```
 sudo install -m 755 target/release/adibi /usr/bin/adibi
 sudo install -d /usr/share/adibi
-sudo install -m 644 target/release/build/adibi-*/out/descriptors.bin /usr/share/adibi/
-sudo install -m 644 target/release/build/adibi-*/out/strings.bin /usr/share/adibi/
+sudo install -m 644 target/release/build/adibi/*/out/descriptors.bin /usr/share/adibi/
+sudo install -m 644 target/release/build/adibi/*/out/strings.bin /usr/share/adibi/
 sudo install -m 644 systemd/*.service systemd/*.socket systemd/*.mount /etc/systemd/system/
 ```
 
